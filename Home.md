@@ -1,9 +1,12 @@
-package abstract1;
+# package abstract1;
 
 
 public abstract class A {
+
     public void Bike()
+
     {
+
         System.out.println("bike is created");
        
     }
